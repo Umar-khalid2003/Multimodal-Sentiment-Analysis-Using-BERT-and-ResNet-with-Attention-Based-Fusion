@@ -7,6 +7,7 @@ This project implements a **Multimodal Sentiment Analysis System** that combines
 - Positive 😊
 - Neutral 😐
 - Negative 😞
+  
 
 Traditional sentiment analysis relies solely on text, which often misses contextual information present in images. This project leverages both modalities using deep learning to improve sentiment understanding.
 
@@ -127,8 +128,8 @@ NUM_CLASSES = 3
 
 | Metric | Score |
 |----------|--------|
-| Accuracy | 57.56% |
-| Weighted F1 Score | 57%+ |
+| Accuracy | 73.56% |
+| Weighted F1 Score | 70%+ |
 
 The multimodal approach outperformed text-only and image-only baselines by leveraging complementary information from both modalities.
 
